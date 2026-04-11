@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94c863a2135904178bb8540e43c27dde, type: 3}
+  m_Name: Lang_EN
+  m_EditorClassIdentifier: Assembly-CSharp::LocalizationData
+  language: 10
+  pairs:
+  - key: continue
+    value: Continue
+  - key: newgame
+    value: New Game
+  - key: settings
+    value: Settings
+  - key: quit
+    value: Quit
+  - key: resolution
+    value: Resolution
+  - key: quality
+    value: Quality
+  - key: generalvolume
+    value: General Volume
+  - key: backgroundvolume
+    value: Background Volume
+  - key: back
+    value: Back
+  - key: resume
+    value: Resume
+  - key: backtomenu
+    value: Back to Menu
+  - key: english
+    value: English
+  - key: backtomenu
+    value: Russian
