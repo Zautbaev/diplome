@@ -89,11 +89,20 @@ namespace HorrorGame.Interaction
             if (Physics.Raycast(_camera.ViewportPointToRay(ScreenCenter), out _hit, distance, _interactableLayer))
             {
                 // ОПТИМИЗАЦИЯ: запрашиваем компонент только если сменился коллайдер
-                if (_lastHitCollider != _hit.collider)
+                if (_lastHitCollider != _hit.collider || _currentTarget == null)
                 {
                     _lastHitCollider = _hit.collider;
-                    _currentTarget = _hit.collider.GetComponent<IInteractable>();
-                    _currentBlocker = _hit.collider.GetComponentInParent<InteractionBlocker>();
+
+                    _currentTarget = _hit.collider.GetComponentInParent<IInteractable>();
+
+                    if (_currentTarget is Component targetComponent)
+                    {
+                        _currentBlocker = targetComponent.GetComponentInParent<InteractionBlocker>();
+                    }
+                    else
+                    {
+                        _currentBlocker = _hit.collider.GetComponentInParent<InteractionBlocker>();
+                    }
                 }
 
                 if (_currentTarget != null && (_currentTarget.CanInteract || IsTargetBlocked()))

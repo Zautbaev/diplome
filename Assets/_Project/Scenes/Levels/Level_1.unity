@@ -9550,7 +9550,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 949b1af525d4092ca921de48edcd776c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HorrorGame.Core.InteractionBlocker
-  isBlocked: 1
+  isBlocked: 0
   blockedHint: "\u0421\u043B\u043E\u043C\u0430\u043D\u043E"
   onBlocked:
     m_PersistentCalls:

@@ -43,16 +43,20 @@ namespace HorrorGame.Interaction
 
         protected override void AnimateOpen()
         {
+            _isOpen = true;
+
             foreach (var part in _subParts)
-                if (part != null) part.AnimateOpen(() => _isOpen = true);
+                if (part != null) part.AnimateOpen(null);
             
             OnOpened?.Invoke();
         }
 
         protected override void AnimateClose()
         {
+            _isOpen = false;
+
             foreach (var part in _subParts)
-                if (part != null) part.AnimateClose(() => _isOpen = false);
+                if (part != null) part.AnimateClose(null);
             
             OnClosed?.Invoke();
         }
