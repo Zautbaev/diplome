@@ -19,25 +19,32 @@ public class LocalizationData : ScriptableObject
     // Скрытый словарь для мгновенного поиска (O(1)) текста по ключу
     private Dictionary<string, string> _cache;
 
+    private static string NormalizeKey(string key)
+    {
+        return string.IsNullOrWhiteSpace(key) ? string.Empty : key.Trim();
+    }
+
     public void InitializeCache()
     {
         _cache = new Dictionary<string, string>();
         foreach (var pair in pairs)
         {
-            if (!_cache.ContainsKey(pair.key))
-            {
-                _cache.Add(pair.key, pair.value);
-            }
+            string normalizedKey = NormalizeKey(pair.key);
+            if (string.IsNullOrEmpty(normalizedKey)) continue;
+
+            if (!_cache.ContainsKey(normalizedKey))
+                _cache.Add(normalizedKey, pair.value);
         }
     }
 
     public string GetText(string key)
     {
         if (_cache == null) InitializeCache();
-        
-        if (_cache.TryGetValue(key, out string result))
+
+        string normalizedKey = NormalizeKey(key);
+        if (!string.IsNullOrEmpty(normalizedKey) && _cache.TryGetValue(normalizedKey, out string result))
             return result;
-            
+
         return $"<{key}>"; // Если перевод забыли добавить, увидим <ui_button_start>
     }
 }

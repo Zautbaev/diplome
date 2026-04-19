@@ -11,6 +11,7 @@ public static class AppSettings
     private const string KeyBgVol    = "App_BgVol";
     private const string KeyResIdx   = "App_ResIdx";
     private const string KeyQuality  = "App_Quality";
+    private const string KeyGender   = "App_PlayerGender";
 
     // ─── Язык ─────────────────────────────────────────────────────────────────
 
@@ -53,5 +54,11 @@ public static class AppSettings
     {
         get => PlayerPrefs.GetInt(KeyQuality, QualitySettings.GetQualityLevel());
         set { PlayerPrefs.SetInt(KeyQuality, value); PlayerPrefs.Save(); }
+    }
+
+    public static PlayerGender PlayerGender
+    {
+        get => (PlayerGender)PlayerPrefs.GetInt(KeyGender, (int)PlayerGender.Unspecified);
+        set { PlayerPrefs.SetInt(KeyGender, (int)value); PlayerPrefs.Save(); }
     }
 }

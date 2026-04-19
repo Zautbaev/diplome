@@ -8,6 +8,11 @@ public class UITextLocalizer : MonoBehaviour
 
     private TextMeshProUGUI _label;
 
+    private static string NormalizeKey(string rawKey)
+    {
+        return string.IsNullOrWhiteSpace(rawKey) ? string.Empty : rawKey.Trim();
+    }
+
     public string GetKey() => key;
 
     private void Awake()
@@ -33,7 +38,8 @@ public class UITextLocalizer : MonoBehaviour
         if (_label == null) _label = GetComponent<TextMeshProUGUI>();
         if (_label == null) _label = GetComponentInChildren<TextMeshProUGUI>();
 
-        if (_label != null && !string.IsNullOrEmpty(key))
-            _label.text = LocalizationManager.GetString(key);
+        string normalizedKey = NormalizeKey(key);
+        if (_label != null && !string.IsNullOrEmpty(normalizedKey))
+            _label.text = LocalizationManager.GetString(normalizedKey);
     }
 }

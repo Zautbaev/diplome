@@ -17,7 +17,7 @@ public class AudioController : MonoBehaviour
     public void ApplyGeneralVolume(float linearVolume)
     {
         if (mainMixer != null)
-            mainMixer.SetFloat("MasterVolume", LinearToDecibel(linearVolume));
+            mainMixer.SetFloat("SFXVolume", LinearToDecibel(linearVolume));
     }
 
     public void ApplyBackgroundVolume(float linearVolume)

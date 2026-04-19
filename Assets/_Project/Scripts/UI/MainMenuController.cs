@@ -4,6 +4,9 @@ using UnityEngine.UI;
 
 public class MainMenuController : MonoBehaviour
 {
+    [Header("Сцены")]
+    [SerializeField] private string newGameSceneName = "Prologue_VN";
+
     [Header("Панели UI")]
     [SerializeField] private GameObject mainMenuPanel;
     [SerializeField] private GameObject settingsPanel;
@@ -50,7 +53,7 @@ public class MainMenuController : MonoBehaviour
     public void OnClickNewGame()
     {
         GameProgressManager.Reset();
-        SceneManager.LoadScene("Level_1");
+        SceneManager.LoadScene(newGameSceneName);
     }
 
     public void OnClickContinue()

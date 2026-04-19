@@ -243,9 +243,24 @@ namespace HorrorGame.Interaction
 
             _isInteracting = false;
             target.Interact();
+            TryPlayInteractionSound(target);
 
             var sender = target as Object;
             GlobalEventBus.Raise(GlobalEventBus.InteractionPerformed, sender);
+        }
+
+        private static void TryPlayInteractionSound(IInteractable target)
+        {
+            if (target is not Component component)
+            {
+                return;
+            }
+
+            var emitter = component.GetComponentInParent<InteractionSoundEmitter>();
+            if (emitter != null)
+            {
+                emitter.Play();
+            }
         }
 
         private void CancelInteraction(IInteractable target = null)

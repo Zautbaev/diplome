@@ -21,21 +21,54 @@ public class HorrorAmbientManager : MonoBehaviour
     [SerializeField] private Transform playerTransform; // Кто слушает (игрок)
     [SerializeField] private float spawnRadius = 10f; // Как далеко от игрока может появиться звук
 
+    private Coroutine _randomSoundCoroutine;
+
     private void Start()
     {
-        // Запускаем базовый гул
-        if (baseAmbientSource != null && baseAmbientClip != null)
+        PlayBaseAmbient();
+        RestartRandomRoutineIfNeeded();
+    }
+
+    public void ChangeAmbient(AudioClip newBaseAmbient, AudioClip[] newScarySounds)
+    {
+        baseAmbientClip = newBaseAmbient;
+        randomScarySounds = newScarySounds ?? System.Array.Empty<AudioClip>();
+
+        PlayBaseAmbient();
+        RestartRandomRoutineIfNeeded();
+    }
+
+    private void PlayBaseAmbient()
+    {
+        if (baseAmbientSource == null)
         {
-            baseAmbientSource.clip = baseAmbientClip;
-            baseAmbientSource.loop = true;
-            baseAmbientSource.volume = baseAmbientVolume;
-            baseAmbientSource.Play();
+            return;
         }
 
-        // Запускаем корутину генерации случайных звуков
-        if (randomScarySounds.Length > 0)
+        if (baseAmbientClip == null)
         {
-            StartCoroutine(RandomSoundRoutine());
+            baseAmbientSource.Stop();
+            baseAmbientSource.clip = null;
+            return;
+        }
+
+        baseAmbientSource.clip = baseAmbientClip;
+        baseAmbientSource.loop = true;
+        baseAmbientSource.volume = baseAmbientVolume;
+        baseAmbientSource.Play();
+    }
+
+    private void RestartRandomRoutineIfNeeded()
+    {
+        if (_randomSoundCoroutine != null)
+        {
+            StopCoroutine(_randomSoundCoroutine);
+            _randomSoundCoroutine = null;
+        }
+
+        if (randomScarySounds != null && randomScarySounds.Length > 0)
+        {
+            _randomSoundCoroutine = StartCoroutine(RandomSoundRoutine());
         }
     }
 
@@ -54,8 +87,17 @@ public class HorrorAmbientManager : MonoBehaviour
 
     private void PlayRandomScarySound()
     {
+        if (randomScarySounds == null || randomScarySounds.Length == 0 || playerTransform == null)
+        {
+            return;
+        }
+
         // Выбираем случайный звук из массива
         AudioClip clipToPlay = randomScarySounds[Random.Range(0, randomScarySounds.Length)];
+        if (clipToPlay == null)
+        {
+            return;
+        }
 
         // Вычисляем случайную позицию вокруг игрока (сфера)
         Vector3 randomPos = playerTransform.position + Random.onUnitSphere * spawnRadius;

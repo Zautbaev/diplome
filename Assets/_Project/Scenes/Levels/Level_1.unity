@@ -131,7 +131,7 @@ GameObject:
   - component: {fileID: 11538917}
   - component: {fileID: 11538916}
   - component: {fileID: 11538915}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -291,7 +291,7 @@ GameObject:
   - component: {fileID: 16299864}
   - component: {fileID: 16299863}
   - component: {fileID: 16299862}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -394,7 +394,7 @@ GameObject:
   - component: {fileID: 19485654}
   - component: {fileID: 19485653}
   - component: {fileID: 19485652}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BackButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -598,7 +598,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 25549752}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Content
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -816,7 +816,7 @@ GameObject:
   - component: {fileID: 122027211}
   - component: {fileID: 122027210}
   - component: {fileID: 122027209}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ResumeButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1217,7 +1217,7 @@ GameObject:
   m_Component:
   - component: {fileID: 223207109}
   - component: {fileID: 223207110}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: General Volume
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1314,7 +1314,7 @@ GameObject:
   - component: {fileID: 229714082}
   - component: {fileID: 229714081}
   - component: {fileID: 229714080}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Quality
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1457,7 +1457,7 @@ GameObject:
   - component: {fileID: 234292270}
   - component: {fileID: 234292269}
   - component: {fileID: 234292268}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Viewport
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1750,7 +1750,7 @@ GameObject:
   - component: {fileID: 241093592}
   - component: {fileID: 241093591}
   - component: {fileID: 241093590}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Viewport
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1961,7 +1961,7 @@ GameObject:
   - component: {fileID: 271798648}
   - component: {fileID: 271798650}
   - component: {fileID: 271798649}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2037,7 +2037,7 @@ GameObject:
   - component: {fileID: 276921305}
   - component: {fileID: 276921304}
   - component: {fileID: 276921303}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Resolution
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2179,7 +2179,7 @@ GameObject:
   - component: {fileID: 277994815}
   - component: {fileID: 277994817}
   - component: {fileID: 277994816}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2317,7 +2317,7 @@ GameObject:
   - component: {fileID: 289855892}
   - component: {fileID: 289855891}
   - component: {fileID: 289855890}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Scrollbar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2441,7 +2441,7 @@ GameObject:
   m_Component:
   - component: {fileID: 299858815}
   - component: {fileID: 299858816}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MainButtons
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2569,7 +2569,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 364373601}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Sliding Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2608,7 +2608,7 @@ GameObject:
   - component: {fileID: 372593488}
   - component: {fileID: 372593487}
   - component: {fileID: 372593486}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Scrollbar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2735,7 +2735,7 @@ GameObject:
   - component: {fileID: 375368381}
   - component: {fileID: 375368380}
   - component: {fileID: 375368379}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BackButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2942,7 +2942,7 @@ GameObject:
   - component: {fileID: 379532291}
   - component: {fileID: 379532290}
   - component: {fileID: 379532289}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: QualityText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3191,7 +3191,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 419172401}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Content
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3234,7 +3234,7 @@ GameObject:
   - component: {fileID: 453303330}
   - component: {fileID: 453303332}
   - component: {fileID: 453303331}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Arrow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3423,7 +3423,7 @@ GameObject:
   - component: {fileID: 487085629}
   - component: {fileID: 487085631}
   - component: {fileID: 487085630}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3625,7 +3625,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 498927254}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Sliding Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3758,6 +3758,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: floor_ceiling_1 (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -3817,7 +3821,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 561900975}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Fill Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3856,7 +3860,7 @@ GameObject:
   - component: {fileID: 568850914}
   - component: {fileID: 568850913}
   - component: {fileID: 568850912}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SettingsPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3953,6 +3957,10 @@ PrefabInstance:
     - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_Name
       value: floor_ceiling_1 (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4140,7 +4148,7 @@ GameObject:
   - component: {fileID: 590247036}
   - component: {fileID: 590247035}
   - component: {fileID: 590247034}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BackgroundVolumeText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4353,7 +4361,7 @@ GameObject:
   - component: {fileID: 613852948}
   - component: {fileID: 613852950}
   - component: {fileID: 613852949}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Fill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4709,7 +4717,7 @@ GameObject:
   - component: {fileID: 643197197}
   - component: {fileID: 643197199}
   - component: {fileID: 643197198}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Checkmark
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4773,6 +4781,59 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 643197196}
   m_CullTransparentMesh: 1
+--- !u!1 &705929407
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 705929409}
+  - component: {fileID: 705929408}
+  m_Layer: 0
+  m_Name: HorrorAmbientManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &705929408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 705929407}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e57e11b4a97424f6fab542c976eacf8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HorrorAmbientManager
+  baseAmbientSource: {fileID: 791188278}
+  baseAmbientClip: {fileID: 0}
+  baseAmbientVolume: 0.525
+  randomScarySounds: []
+  sfxMixerGroup: {fileID: 0}
+  minTimeBetweenSounds: 5
+  maxTimeBetweenSounds: 15
+  playerTransform: {fileID: 0}
+  spawnRadius: 10
+--- !u!4 &705929409
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 705929407}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.874, y: 1.35339, z: -0.41657}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &706258049
 GameObject:
   m_ObjectHideFlags: 0
@@ -4857,7 +4918,7 @@ GameObject:
   - component: {fileID: 716037041}
   - component: {fileID: 716037043}
   - component: {fileID: 716037042}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4932,6 +4993,14 @@ PrefabInstance:
     - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_Name
       value: floor_ceiling_1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5119,7 +5188,7 @@ GameObject:
   - component: {fileID: 738676495}
   - component: {fileID: 738676494}
   - component: {fileID: 738676493}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: ResolutionText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5475,7 +5544,7 @@ GameObject:
   - component: {fileID: 768490230}
   - component: {fileID: 768490232}
   - component: {fileID: 768490231}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Arrow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5560,6 +5629,14 @@ PrefabInstance:
     - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_Name
       value: floor_ceiling_1 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5930,7 +6007,7 @@ GameObject:
   - component: {fileID: 837740433}
   - component: {fileID: 837740435}
   - component: {fileID: 837740434}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6004,7 +6081,7 @@ GameObject:
   m_Component:
   - component: {fileID: 848421639}
   - component: {fileID: 848421640}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Background Volume
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6095,7 +6172,7 @@ GameObject:
   - component: {fileID: 857722311}
   - component: {fileID: 857722313}
   - component: {fileID: 857722312}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6263,7 +6340,7 @@ GameObject:
   - component: {fileID: 873907516}
   - component: {fileID: 873907518}
   - component: {fileID: 873907517}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6338,7 +6415,7 @@ GameObject:
   - component: {fileID: 880010390}
   - component: {fileID: 880010392}
   - component: {fileID: 880010391}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6475,6 +6552,14 @@ PrefabInstance:
     - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_Name
       value: floor_ceiling_1 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6742,7 +6827,7 @@ GameObject:
   m_Component:
   - component: {fileID: 924745913}
   - component: {fileID: 924745914}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6831,7 +6916,7 @@ GameObject:
   - component: {fileID: 928334149}
   - component: {fileID: 928334148}
   - component: {fileID: 928334147}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: AwakeBlackScreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7106,7 +7191,7 @@ GameObject:
   - component: {fileID: 975397533}
   - component: {fileID: 975397535}
   - component: {fileID: 975397534}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TitleText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7243,7 +7328,7 @@ GameObject:
   - component: {fileID: 983381155}
   - component: {fileID: 983381157}
   - component: {fileID: 983381156}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Checkmark
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7356,6 +7441,23 @@ MonoBehaviour:
   OnRead:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1031190202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1031190189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8f7e780d35279c52a17a3fe14a1f831, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HorrorGame.Interaction.InteractionSoundEmitter
+  source: {fileID: 1114828490}
+  clips:
+  - {fileID: 8300000, guid: 27b34ae3f2b9965be97724446d630163, type: 3}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
 --- !u!1 &1031968908
 GameObject:
   m_ObjectHideFlags: 0
@@ -7367,7 +7469,7 @@ GameObject:
   - component: {fileID: 1031968909}
   - component: {fileID: 1031968911}
   - component: {fileID: 1031968910}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Image (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7441,7 +7543,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1032540939}
   - component: {fileID: 1032540940}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: GameObject
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7489,7 +7591,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1045311633}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Sliding Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7570,7 +7672,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1070841397}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Handle Slide Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7731,6 +7833,162 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
   m_PrefabInstance: {fileID: 1107459695}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1114828489
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1114828492}
+  - component: {fileID: 1114828491}
+  - component: {fileID: 1114828490}
+  m_Layer: 0
+  m_Name: AudioMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1114828490
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1114828489}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1114828491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1114828489}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e2cdb8729a428659a1447ea280c40f2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AdaptiveMusicController
+  musicSource: {fileID: 1114828490}
+  defaultMusic: {fileID: 8300000, guid: 8c2bb7c3c4782c3e29323e7a5b66ce33, type: 3}
+  defaultLoop: 1
+  useSceneNameAsLocation: 1
+  transitionFadeDuration: 0.6
+  locationMusic:
+  - locationId: 1
+    clip: {fileID: 8300000, guid: 0a70abaf860b4fc988d0176f872d8fef, type: 3}
+    loop: 1
+  eventMusic: []
+  interactionMusic:
+  - interactionSource: {fileID: 0}
+    clip: {fileID: 0}
+    loop: 0
+--- !u!4 &1114828492
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1114828489}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.69847, y: 0.87078, z: 7.97324}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1115940984
 GameObject:
   m_ObjectHideFlags: 0
@@ -8007,7 +8265,7 @@ GameObject:
   - component: {fileID: 1139459800}
   - component: {fileID: 1139459802}
   - component: {fileID: 1139459801}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8082,7 +8340,7 @@ GameObject:
   - component: {fileID: 1142081578}
   - component: {fileID: 1142081580}
   - component: {fileID: 1142081579}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Checkmark
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8237,7 +8495,7 @@ GameObject:
   - component: {fileID: 1146777727}
   - component: {fileID: 1146777726}
   - component: {fileID: 1146777725}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: BackToMenuButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8567,7 +8825,7 @@ GameObject:
   - component: {fileID: 1177543371}
   - component: {fileID: 1177543373}
   - component: {fileID: 1177543372}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -8891,7 +9149,7 @@ GameObject:
   - component: {fileID: 1221230572}
   - component: {fileID: 1221230571}
   - component: {fileID: 1221230570}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Template
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9165,7 +9423,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1251621006}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: LanguageDropdown
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9192,6 +9450,78 @@ RectTransform:
   m_AnchoredPosition: {x: 750, y: 375}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1276794524
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1276794527}
+  - component: {fileID: 1276794526}
+  - component: {fileID: 1276794525}
+  m_Layer: 0
+  m_Name: AmbientTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1276794525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276794524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97213624fa00b40ddad1362a9d726326, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AmbientTrigger
+  ambientManager: {fileID: 705929408}
+  adaptiveMusicController: {fileID: 1114828491}
+  locationId: 1
+  consumeAfterEnter: 1
+  newBaseAmbient: {fileID: 0}
+  newScarySounds: []
+--- !u!65 &1276794526
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276794524}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1276794527
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276794524}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.046, y: 1.52, z: 9.432}
+  m_LocalScale: {x: 1.9414312, y: 3.119106, z: 2.6532824}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1284806929
 GameObject:
   m_ObjectHideFlags: 0
@@ -9201,7 +9531,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1284806930}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Handle Slide Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9489,7 +9819,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1325104135}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f7d344e25a4fa12b1afb72e709b460c5, type: 3}
   m_Name: 
@@ -9500,7 +9830,7 @@ MonoBehaviour:
   _digipickService: {fileID: 891813953}
   _autoUnlockIfMinigameUnavailable: 1
   _autoAssignDifficulty: 1
-  _difficultyIndex: 1
+  _difficultyIndex: 0
   _undoCount: 3
   _disableAuto: 1
 --- !u!114 &1325104151
@@ -9567,7 +9897,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1333255003}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Fill Area
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9715,7 +10045,7 @@ GameObject:
   - component: {fileID: 1336464802}
   - component: {fileID: 1336464801}
   - component: {fileID: 1336464800}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: UI_Interaction
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9818,7 +10148,7 @@ GameObject:
   - component: {fileID: 1370338409}
   - component: {fileID: 1370338411}
   - component: {fileID: 1370338410}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Arrow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9956,7 +10286,7 @@ GameObject:
   - component: {fileID: 1382991621}
   - component: {fileID: 1382991620}
   - component: {fileID: 1382991619}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Viewport
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10045,7 +10375,7 @@ GameObject:
   - component: {fileID: 1383257677}
   - component: {fileID: 1383257679}
   - component: {fileID: 1383257678}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Handle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10403,7 +10733,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1430292132}
   - component: {fileID: 1430292133}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10491,7 +10821,7 @@ GameObject:
   - component: {fileID: 1431028461}
   - component: {fileID: 1431028463}
   - component: {fileID: 1431028462}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10753,7 +11083,7 @@ GameObject:
   - component: {fileID: 1482460374}
   - component: {fileID: 1482460373}
   - component: {fileID: 1482460372}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Template
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -10861,6 +11191,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: floor_ceiling_1 (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_TagString
+      value: Wood
+      objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4
@@ -10922,6 +11260,14 @@ PrefabInstance:
     - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_Name
       value: floor_ceiling_1 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10989,6 +11335,14 @@ PrefabInstance:
     - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_Name
       value: floor_ceiling_1 (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_TagString
+      value: Wood
       objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11118,7 +11472,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1558119399}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Content
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11189,7 +11543,7 @@ GameObject:
   - component: {fileID: 1574809323}
   - component: {fileID: 1574809325}
   - component: {fileID: 1574809324}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PausePanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11330,7 +11684,7 @@ GameObject:
   - component: {fileID: 1601141346}
   - component: {fileID: 1601141345}
   - component: {fileID: 1601141344}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: SettingsButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11601,7 +11955,7 @@ GameObject:
   - component: {fileID: 1613253183}
   - component: {fileID: 1613253182}
   - component: {fileID: 1613253181}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Dropdown
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11741,7 +12095,7 @@ GameObject:
   - component: {fileID: 1672333340}
   - component: {fileID: 1672333339}
   - component: {fileID: 1672333338}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Image
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11885,6 +12239,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 299b22fd178df47189f998a4cc571da4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1031190198}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 299b22fd178df47189f998a4cc571da4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1031190202}
   m_SourcePrefab: {fileID: 100100000, guid: 299b22fd178df47189f998a4cc571da4, type: 3}
 --- !u!1001 &1681630024
 PrefabInstance:
@@ -12020,7 +12377,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1709151270}
   - component: {fileID: 1709151271}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12108,7 +12465,7 @@ GameObject:
   - component: {fileID: 1710854012}
   - component: {fileID: 1710854014}
   - component: {fileID: 1710854013}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12220,6 +12577,8 @@ GameObject:
   - component: {fileID: 1750317574}
   - component: {fileID: 1750317571}
   - component: {fileID: 1750317573}
+  - component: {fileID: 1750317576}
+  - component: {fileID: 1750317575}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -12366,6 +12725,131 @@ MonoBehaviour:
   _lostTargetDelay: 0.1
   _normalInteractDelay: 0.12
   _heavyInteractDelay: 0.65
+--- !u!114 &1750317575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1750317567}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dda792ff3672b75e87d2776a9c828c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootstepAudioController
+  movementController: {fileID: 1750317572}
+  footstepSource: {fileID: 1750317576}
+  defaultFootsteps:
+  - {fileID: 8300000, guid: 92530cc11f00ebc39bb5c171320a08e2, type: 3}
+  surfaceProfiles:
+  - surfaceTag: Wood
+    clips:
+    - {fileID: 8300000, guid: 2d3e6586d7d3000b7bf4f0d97caad1c0, type: 3}
+    volumeMultiplier: 1.13
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 128
+  raycastDistance: 1.5
+  raycastStartOffset: 0.2
+  volume: 0.9
+  pitchRange: {x: 0.95, y: 1.08}
+--- !u!82 &1750317576
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1750317567}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1775245371
 GameObject:
   m_ObjectHideFlags: 0
@@ -12494,7 +12978,7 @@ GameObject:
   - component: {fileID: 1775437799}
   - component: {fileID: 1775437801}
   - component: {fileID: 1775437800}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12920,7 +13404,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1846209045}
   - component: {fileID: 1846209046}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: MainButtons
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12986,7 +13470,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1866973783}
   - component: {fileID: 1866973782}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: PauseSystem
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13033,7 +13517,7 @@ GameObject:
   - component: {fileID: 1906362967}
   - component: {fileID: 1906362969}
   - component: {fileID: 1906362968}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Fill
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13232,7 +13716,7 @@ GameObject:
   - component: {fileID: 1967738249}
   - component: {fileID: 1967738251}
   - component: {fileID: 1967738250}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13370,7 +13854,7 @@ GameObject:
   - component: {fileID: 1977012822}
   - component: {fileID: 1977012821}
   - component: {fileID: 1977012820}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: UI_Pause
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -13472,6 +13956,10 @@ PrefabInstance:
     - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_Name
       value: floor_ceiling_1 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 3746649712821715582, guid: 006df9c82375945979464f35412cd238, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4086197236642257092, guid: 006df9c82375945979464f35412cd238, type: 3}
       propertyPath: m_LocalPosition.x
@@ -13836,7 +14324,7 @@ GameObject:
   - component: {fileID: 2042926599}
   - component: {fileID: 2042926601}
   - component: {fileID: 2042926600}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TitleText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14036,7 +14524,7 @@ GameObject:
   - component: {fileID: 2051561285}
   - component: {fileID: 2051561284}
   - component: {fileID: 2051561283}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: GeneralVolumeText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14185,7 +14673,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2053273756}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: UI
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14457,7 +14945,7 @@ GameObject:
   - component: {fileID: 2087378505}
   - component: {fileID: 2087378504}
   - component: {fileID: 2087378503}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Template
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14564,7 +15052,7 @@ GameObject:
   - component: {fileID: 2116616333}
   - component: {fileID: 2116616335}
   - component: {fileID: 2116616334}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Item Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14702,7 +15190,7 @@ GameObject:
   - component: {fileID: 2120568860}
   - component: {fileID: 2120568859}
   - component: {fileID: 2120568858}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Scrollbar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14828,6 +15316,7 @@ GameObject:
   - component: {fileID: 2132086193}
   - component: {fileID: 2132086192}
   - component: {fileID: 2132086195}
+  - component: {fileID: 2132086196}
   m_Layer: 6
   m_Name: CallButton_0
   m_TagString: Untagged
@@ -14910,6 +15399,22 @@ MonoBehaviour:
   onUnblocked:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &2132086196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2132086189}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8f7e780d35279c52a17a3fe14a1f831, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HorrorGame.Interaction.InteractionSoundEmitter
+  source: {fileID: 791188278}
+  clips: []
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
 --- !u!1001 &9008520357607221070
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14992,3 +15497,6 @@ SceneRoots:
   - {fileID: 1775245373}
   - {fileID: 2074526614}
   - {fileID: 1677922353}
+  - {fileID: 1276794527}
+  - {fileID: 705929409}
+  - {fileID: 1114828492}

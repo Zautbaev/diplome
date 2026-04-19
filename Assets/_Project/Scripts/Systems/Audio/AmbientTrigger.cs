@@ -4,6 +4,9 @@ using UnityEngine;
 public class AmbientTrigger : MonoBehaviour
 {
     [SerializeField] private HorrorAmbientManager ambientManager;
+    [SerializeField] private AdaptiveMusicController adaptiveMusicController;
+    [SerializeField] private string locationId;
+    [SerializeField] private bool consumeAfterEnter = true;
     [SerializeField] private AudioClip newBaseAmbient;
     [SerializeField] private AudioClip[] newScarySounds;
 
@@ -11,14 +14,20 @@ public class AmbientTrigger : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            // Здесь можно добавить плавное затухание (FadeOut) старого трека
-            // и включение нового. Для простоты сейчас просто заменим массивы.
-            
-            // Если нужно, расширь скрипт HorrorAmbientManager публичными методами
-            // вроде ChangeAmbient(newBaseAmbient, newScarySounds);
-            
-            Debug.Log("Атмосфера изменилась. Теперь будет страшнее.");
-            Destroy(gameObject); // Срабатывает только один раз
+            if (ambientManager != null)
+            {
+                ambientManager.ChangeAmbient(newBaseAmbient, newScarySounds);
+            }
+
+            if (adaptiveMusicController != null)
+            {
+                adaptiveMusicController.OnLocationEntered(locationId);
+            }
+
+            if (consumeAfterEnter)
+            {
+                Destroy(gameObject);
+            }
         }
     }
 }
